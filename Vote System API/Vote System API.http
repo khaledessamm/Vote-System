@@ -1,6 +1,9 @@
-@Vote_System_API_HostAddress = http://localhost:5079
+@Vote_System_API_HostAddress = https://localhost:7135
 
-GET {{Vote_System_API_HostAddress}}/weatherforecast/
-Accept: application/json
+
+
+###
+
+GET {{Vote_System_API_HostAddress}}/api/polls/GetAll
 
 ###
