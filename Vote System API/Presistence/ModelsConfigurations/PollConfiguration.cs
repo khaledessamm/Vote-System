@@ -1,0 +1,21 @@
+﻿
+
+namespace Vote_System_API.Presistence.ModelsConfigurations;
+
+public class PollConfiguration: IEntityTypeConfiguration<Poll>
+{
+
+
+public void Configure(EntityTypeBuilder<Poll> builder)
+    {
+        builder.HasIndex(p=>p.Title).IsUnique();
+        builder.Property(p=>p.Title)
+            .HasMaxLength(100)
+            .IsRequired();
+
+        builder.Property(p => p.Description)
+            .HasMaxLength(1500);
+            
+
+    }
+}

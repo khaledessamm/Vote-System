@@ -4,6 +4,9 @@ public record PollResponse
     (
     int Id,
     string Title,
-    string Description
+    string Description,
+    bool IsPublished,
+    DateOnly StartsAt,
+    DateOnly EndsAt
     );
 
